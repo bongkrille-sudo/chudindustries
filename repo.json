@@ -17,8 +17,30 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/bongindustries/raw/main/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/bongindustries/raw/main/latest.zip",
-    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/bongindustries/raw/main/latest.zip"
+    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/bongindustries/raw/main/GearsetFilter.zip",
+    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/bongindustries/raw/main/GearsetFilter.zip",
+    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/bongindustries/raw/main/GearsetFilter.zip"
+  },
+  {
+    "Author": "bongkrille",
+    "Name": "look forward to it in ec v3",
+    "InternalName": "look forward to it in ec v3",
+    "AssemblyVersion": "3.0.0.0",
+    "Description": "Too much effort. Might wanna go to an inn to have it meld.",
+    "Punchline": "Too much effort.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/bongkrille-sudo/bongindustries",
+    "Tags": ["gear", "materia", "planner"],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/bongindustries/raw/main/LookForwardToIt.zip",
+    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/bongindustries/raw/main/LookForwardToIt.zip",
+    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/bongindustries/raw/main/LookForwardToIt.zip"
   }
 ]
