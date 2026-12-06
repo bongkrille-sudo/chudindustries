@@ -1,0 +1,24 @@
+[
+  {
+    "Author": "bongkrille",
+    "Name": "Gear Set Search",
+    "InternalName": "GearsetFilter",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Adds a panel next to the Gear Set window where you can type to search your gear sets (by name, job abbreviation, job name or set number) and filter them by role or job. Click a set to equip it. Use /gearsearch to open it on its own.",
+    "Punchline": "Search and filter your gear sets by name, job or role.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/bongkrille-sudo/bongindustries",
+    "Tags": ["gearset", "gear", "ui", "qol"],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/bongindustries/raw/main/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/bongindustries/raw/main/latest.zip",
+    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/bongindustries/raw/main/latest.zip"
+  }
+]
