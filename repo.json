@@ -17,9 +17,9 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudindustries/raw/main/GearsetFilter.zip",
-    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudindustries/raw/main/GearsetFilter.zip",
-    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudindustries/raw/main/GearsetFilter.zip"
+    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudindustries/raw/main/gearsetfilter.zip",
+    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudindustries/raw/main/gearsetfilter.zip",
+    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudindustries/raw/main/gearsetfilter.zip"
   },
   {
     "Author": "bongkrille",
