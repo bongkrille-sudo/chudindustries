@@ -79,5 +79,33 @@
     "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudindustries/raw/main/ucobneuroscoring.zip",
     "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudindustries/raw/main/ucobneuroscoring.zip",
     "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudindustries/raw/main/ucobneuroscoring.zip"
+  },
+  {
+    "Author": "bongkrille",
+    "Name": "AutoPet",
+    "InternalName": "AutoPet",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "After a duty wipe, reset, or when you are raised, automatically casts Summon Carbuncle on ACN/SMN or Summon Eos on SCH if your pet is missing. /autopet to configure.",
+    "Punchline": "Re-summons Carbuncle (SMN) and Eos (SCH) after a wipe or raise.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/bongkrille-sudo/chudindustries",
+    "Tags": [
+      "summoner",
+      "scholar",
+      "pet",
+      "carbuncle",
+      "fairy"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/bongkrille-sudo/chudindustries/raw/main/autopet.zip",
+    "DownloadLinkUpdate": "https://github.com/bongkrille-sudo/chudindustries/raw/main/autopet.zip",
+    "DownloadLinkTesting": "https://github.com/bongkrille-sudo/chudindustries/raw/main/autopet.zip"
   }
 ]
